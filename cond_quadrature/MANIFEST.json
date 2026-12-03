@@ -1,0 +1,8 @@
+{
+  "core.py": {
+    "sha256": "a2b7aeaf308bc0c8e2ae8b020fda44309a68f72412dbfe42b9c704fbe2a25acb"
+  },
+  "../farco/assets/conditional_offsets.json": {
+    "sha256": "81b6af4a3aa7a67f9771778cdf78f4e0225987bda1fb135c52184f8ffbe7fa1c"
+  }
+}
