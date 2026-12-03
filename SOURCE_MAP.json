@@ -1,0 +1,994 @@
+{
+  "cond_quadrature/MANIFEST.json": [
+    {
+      "original": "research_prototypes/ccrpr_module1_delivery_20261013/offline/MANIFEST.json",
+      "original_sha256": "56d12a9489ac03682bc613778967cd934e6c764e4e0c14017b40f3e7b7fb09d6",
+      "release_sha256": "bfe792e62a3307942afc629a10c3c592bee06f9a498428c60af6616f435635da"
+    }
+  ],
+  "cond_quadrature/core.py": [
+    {
+      "original": "research_prototypes/ccrpr_module1_delivery_20261013/offline/core.py",
+      "original_sha256": "09b5567bda2a59aed9bd9aac8ff5e3df106e849dca9b9f1e6cdea74890b88c30",
+      "release_sha256": "a2b7aeaf308bc0c8e2ae8b020fda44309a68f72412dbfe42b9c704fbe2a25acb"
+    }
+  ],
+  "cond_quadrature/rebuild_table.py": [
+    {
+      "original": "research_prototypes/ccrpr_module1_delivery_20261013/offline/rebuild_table.py",
+      "original_sha256": "a78a92e904a3f25db5860a5b3f3f9ab71c11f9f50fc96ad18e66757640373b98",
+      "release_sha256": "c699c3b1a402c3b34e2a7fc8925d56bc4130304bd7b03fe2143cc75efb6eb086"
+    }
+  ],
+  "farco/__init__.py": [
+    {
+      "original": "caie-v167-release/farco/__init__.py",
+      "original_sha256": "4cab3d594563414da3b61003d8d401fa9ce5c1fa87b40721698122492b033f1f",
+      "release_sha256": "016f4d469d932b7f347c3a488016b60bc92b5d3004e051b0a3d876ba1131466e"
+    }
+  ],
+  "farco/assets/conditional_offsets.json": [
+    {
+      "original": "research_prototypes/ccrpr_module1_delivery_20261013/bundle/assets/table_high.json",
+      "original_sha256": "81b6af4a3aa7a67f9771778cdf78f4e0225987bda1fb135c52184f8ffbe7fa1c",
+      "release_sha256": "81b6af4a3aa7a67f9771778cdf78f4e0225987bda1fb135c52184f8ffbe7fa1c"
+    }
+  ],
+  "farco/assets/observation_model.json": [
+    {
+      "original": "research_prototypes/ccrpr_module1_delivery_20261013/bundle/assets/MODEL_ANALYSIS.json",
+      "original_sha256": "6467e9f19b7df1338370108831bc85f7b8a39afd17d546d4669a7de35db05371",
+      "release_sha256": "6467e9f19b7df1338370108831bc85f7b8a39afd17d546d4669a7de35db05371"
+    }
+  ],
+  "farco/authorized_views.py": [
+    {
+      "original": "research_prototypes/three_module_execution_20261025/integration_support.py",
+      "original_sha256": "9d439519c2d4f9f5231b03d94ec7c5a38b5bbf0cdadf8986f5f648991a296aac",
+      "release_sha256": "b603e825328f34a4016b7c81a0e3653ae4ec5d7c107bf7b159bc40c4f9378dc0",
+      "symbols": [
+        "digest"
+      ]
+    },
+    {
+      "original": "research_prototypes/three_module_execution_20261025/bindings.py",
+      "original_sha256": "8b76a033d43ed6b9a7599696e7bfa6ab63733819caa4dfe1afa188c9a8e7ff0b",
+      "release_sha256": "b603e825328f34a4016b7c81a0e3653ae4ec5d7c107bf7b159bc40c4f9378dc0",
+      "symbols": [
+        "replace_aliases",
+        "ReleaseAdapter",
+        "install",
+        "uninstall"
+      ]
+    }
+  ],
+  "farco/bounded_query.py": [
+    {
+      "original": "research_prototypes/FARCO_研究档案/113_后段有界查询固定状态小试_20261020/query113.py",
+      "original_sha256": "d3c68737d1cd2a07a59249cfe239cdb755c1bddeba15f6a46a1925994fc51dbb",
+      "release_sha256": "1b31999136796852ceb3f7482599a6bf61e1a9f9522a792be83c348b31c3c432"
+    }
+  ],
+  "farco/carrier_service.py": [
+    {
+      "original": "research_prototypes/FARCO_研究档案/108_V中央摘要接口落实_20261020/local_service108.py",
+      "original_sha256": "de6478d1f92d90b8b34c652482239d496a44395b88d8080f74d1bcd7b2c698ed",
+      "release_sha256": "a6ef414a017a629fa76019c888eff18b9634a8c39b258b770c1fc9ab67aba06f",
+      "symbols": [
+        "LocalFrozen",
+        "Carrier",
+        "PrivateHost"
+      ]
+    }
+  ],
+  "farco/certificate.py": [
+    {
+      "original": "research_prototypes/module3_cond_vbq_loo_n10_n15_20261115/native_loo.py",
+      "original_sha256": "c93990765fe25b57e2eec889de9c060ad7901dd278146b0251bdcefc5b66b12b",
+      "release_sha256": "0dfcb47d8432122806b39d090a4ace36cc64554340d57abccfc1cf493720156e"
+    },
+    {
+      "original": "research_prototypes/module3_VBQ_native_coalitions_20261109/settlement_check.py",
+      "original_sha256": "5a190144acb606683bce814450e943c9cf2c7f47f0b45a4894fec65ce656cf90",
+      "release_sha256": "0dfcb47d8432122806b39d090a4ace36cc64554340d57abccfc1cf493720156e"
+    }
+  ],
+  "farco/coalition.py": [
+    {
+      "original": "research_prototypes/module3_VBQ_native_coalitions_20261109/native_coalitions.py",
+      "original_sha256": "8552985dc4080395a209e2af5e8115dee14ebcaaab528b7734ca279d8f4b3df0",
+      "release_sha256": "f0324d86c77ae0c6c754bef7bdde5e433d5ffcfdb1aefedad4159277da9a6d9e"
+    }
+  ],
+  "farco/coalition_master.py": [
+    {
+      "original": "research_prototypes/compensation_error_resolved_pilot_20261015/error_adapter.py",
+      "original_sha256": "0232428410acaf7dc05d4d41fb46b032d4250bfb746c0ad2f2385df68264452d",
+      "release_sha256": "90eb8dcb57f9ff973aa8bf9edce3a1806d637f994c35475c17ff3c67bd1a2055",
+      "symbols": [
+        "assignment_audit",
+        "native_nomination"
+      ]
+    },
+    {
+      "original": "research_prototypes/compensation_residual_search_pilot_20261015/residual_adapter.py",
+      "original_sha256": "f812360f295faccff17c9dbca7b3522c2fa0bfa43caeb5e5144fdf9ceca8fac6",
+      "release_sha256": "90eb8dcb57f9ff973aa8bf9edce3a1806d637f994c35475c17ff3c67bd1a2055",
+      "symbols": [
+        "seed_quote"
+      ]
+    },
+    {
+      "original": "research_prototypes/compensation_payment_guided_pilot_20261015/pool_proxy.py",
+      "original_sha256": "31fd5cdae6b14afb9365ff3c82c491e281cfb7b51ec09d74a4b61787a06524ab",
+      "release_sha256": "90eb8dcb57f9ff973aa8bf9edce3a1806d637f994c35475c17ff3c67bd1a2055",
+      "symbols": [
+        "validate_selection"
+      ]
+    },
+    {
+      "original": "research_prototypes/compensation_fairness_pilot_20261017/coalition_adapter.py",
+      "original_sha256": "da90c31df937f4cef27e11d425bc4a4fcd3b66dcab77f112e92fe1859bc62689",
+      "release_sha256": "90eb8dcb57f9ff973aa8bf9edce3a1806d637f994c35475c17ff3c67bd1a2055",
+      "symbols": [
+        "solve_summary"
+      ]
+    }
+  ],
+  "farco/cond.py": [
+    {
+      "original": "research_prototypes/ccrpr_module1_delivery_20261013/bundle/source_hint.py",
+      "original_sha256": "f0935314f2e87c0d3cc39085d34f5db52c78d901cea42987318a7fb6b38ae36a",
+      "release_sha256": "5a0005d0cbbf4158ce5a5e0c98b54572d98f0219b703853b3ccee59c5864bbd6"
+    }
+  ],
+  "farco/coordination.py": [
+    {
+      "original": "research_prototypes/FARCO_研究档案/118_完整V按需披露集成小试_20261021/run118.py",
+      "original_sha256": "2643a0372a9f482fbb0f086545753c57eb42efba6e7880deb26efd80058ada88",
+      "release_sha256": "69dde4b10f70b83ab77ba085383f4bc1e8de32cb8baa6ff92cf9a55056e58882",
+      "symbols": [
+        "outputs",
+        "child"
+      ]
+    }
+  ],
+  "farco/coordinator.py": [
+    {
+      "original": "research_prototypes/FARCO_研究档案/108_V中央摘要接口落实_20261020/coordinator108.py",
+      "original_sha256": "67d81bdfc2f6db903c0ba04bc7d359f7f3779669f7cd30ec0ee059ee070816bc",
+      "release_sha256": "8800d60793ae303ada998a649fe369ba1b9eb007350e01417ef97f759026da2a"
+    }
+  ],
+  "farco/coordinator_client.py": [
+    {
+      "original": "research_prototypes/FARCO_研究档案/108_V中央摘要接口落实_20261020/client108.py",
+      "original_sha256": "5822e171e48ddc09868b83e720cbd46a2b13ec76515ed1aaca078a1826bfa3bb",
+      "release_sha256": "81f2697a580028aaac95f21a57d3a9e5a19ca458d84528073563abfd0b8c3dbb"
+    }
+  ],
+  "farco/decode_reports.py": [
+    {
+      "original": "research_prototypes/ccrpr_module1_delivery_20261013/bundle/recover.py",
+      "original_sha256": "b62b1c40be0b1b75a21127493f24460f49f1a0ccbadc83edcaecb9465c39a496",
+      "release_sha256": "bd176895b87c7c4d09dffee18db702a292e9a7f4f266a921e573c88bf424e570"
+    }
+  ],
+  "farco/dual_certificate.py": [
+    {
+      "original": ".tmp_cond_vbq_lp_recovery_20261115/validate_late_mask.py",
+      "original_sha256": "730811fb59bf371c45bf1e0e083240a92c03eb03b04e03bad8fae4d5551d8720",
+      "release_sha256": "6a4e10ee606a517944f2f155b0ae7f3dd349a2fd13ed2a30bb93fb2bc8fd00da"
+    }
+  ],
+  "farco/evaluate.py": [
+    {
+      "original": "caie-v167-release/farco/evaluate.py",
+      "original_sha256": "3957339567005a60e594c7ddd7c3164fd5a5e10b76362471567da4e8cccb2cad",
+      "release_sha256": "782f2ba520fecc82f0c0133ef760b9e0722688e77f8e33cded17a6b84c646cea"
+    }
+  ],
+  "farco/files.py": [
+    {
+      "original": "caie-v167-release/farco/files.py",
+      "original_sha256": "fe6c659d396ca53d655a105f6b280d53ef0948090523ec32e84f11d744655e2c",
+      "release_sha256": "cb864631fd5adf585ead0f03fa44060c328c34914aaf6b75ba94fd57c6859279"
+    }
+  ],
+  "farco/fixed_order_quote.py": [
+    {
+      "original": "research_prototypes/FARCO_研究档案/61_冻结视图报价版本控制_20260927/versioned_g.py",
+      "original_sha256": "8146de802762d1bd18f72ac92e00c76e051285c476dd635e56986fd6973e264b",
+      "release_sha256": "7a12ca6f815db57c017e46a07d1ee3fd3ac09d4ca676c873f4f657863169b528",
+      "symbols": [
+        "local_requote"
+      ]
+    }
+  ],
+  "farco/initial_disclosure.py": [
+    {
+      "original": "research_prototypes/FARCO_研究档案/111_前段按请求披露小试_20261020/disclosure111.py",
+      "original_sha256": "a27f726b558b64ab48b70a16648c92947058e702ac57111899c6fad44a7cbe26",
+      "release_sha256": "6728765647db97fb74426312afb77a2b6f74a19fc364b66590a3f4732204a6d4"
+    }
+  ],
+  "farco/insertion_cache.py": [
+    {
+      "original": "research_prototypes/farco_pricing_acceleration_20260920/lazy_insertion.py",
+      "original_sha256": "24b2f611f59576ce8d38b894159cfb360e0bb62e93797c4775ccb09b1a9e5d35",
+      "release_sha256": "79f782bd04b2b9363797ad5b9c3a2190a34e07b69b4826679429ee53e44d5d91"
+    }
+  ],
+  "farco/kernels/__init__.py": [
+    {
+      "description": "Python package for the routing primitives",
+      "release_sha256": "ef801618c0afbdb2168e755f79e98ab5dc2312596eeb3df5fe7a10c39e5f8e34"
+    }
+  ],
+  "farco/kernels/adapted_baselines.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/n_carrier_adapted_baselines.py",
+      "original_sha256": "ed66afe2254a39391594f8266b5313112fd24c73a38d19e1906056aa4cac710d",
+      "release_sha256": "fef7e2e876cf174a2d142f4967e4aa7a585eb8fd297969aa3fa344865a186446",
+      "symbols": [
+        "AdaptedBaselineResult",
+        "_assignment_views",
+        "_candidate_contractors",
+        "_carriers",
+        "_distance",
+        "_migration_net_gain",
+        "_original_views",
+        "_owner_by_token",
+        "_partner_map",
+        "_planning_task_by_token",
+        "_single_task_migrations"
+      ]
+    }
+  ],
+  "farco/kernels/atomic_route_bundle_master.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/n_carrier_atomic_route_bundle_master.py",
+      "original_sha256": "dd90146b0e07e0d307432519d8f2a21455a10238769c7d62dbb6da98722e4a81",
+      "release_sha256": "6740f684e809b1d920bee1cd4f3f37caee260eadb20d1e9376a00d1c1e710d1e",
+      "symbols": [
+        "AtomicBundleSelectionResult",
+        "AtomicRouteBundle",
+        "CentralBundleBid",
+        "_validate_column_tokens",
+        "build_atomic_route_bundle",
+        "solve_atomic_bundle_cover_milp",
+        "validate_atomic_bundle",
+        "validate_atomic_selection"
+      ]
+    }
+  ],
+  "farco/kernels/coalition_runner.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/n_carrier_coalition_runner.py",
+      "original_sha256": "ea7e108420c9fc36819be1894b3305211ee07f33b15649c731d3b33efb567397",
+      "release_sha256": "3a643408c28c08c7b745cac0a5571205d4a2b98b13106f2f252ecb7be881212c",
+      "symbols": [
+        "CoalitionExecution",
+        "CoalitionKey",
+        "CoalitionRunRecord",
+        "CoalitionScenario",
+        "CoalitionScenarioView",
+        "_coalition_key",
+        "build_coalition_scenario_view",
+        "evaluate_coalition_plan",
+        "restrict_coalition_scenario"
+      ]
+    }
+  ],
+  "farco/kernels/contract_net_choices.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/n_carrier_contract_net_safe_union_lite_fast_ablation.py",
+      "original_sha256": "b4ab697e219d170e27062af96c739c86aeff3eef9219a9be0ef85671522e8e0c",
+      "release_sha256": "7f66ebabe62a4d5c2c9922d78b8005a02d4868c062f0de8de826e112af761e0f",
+      "symbols": [
+        "RUNTIME_REUSE_ABLATION_CONFIG",
+        "SAFE_UNION_LITE_FAST_RUNTIME_REUSE_METHOD_ID"
+      ]
+    }
+  ],
+  "farco/kernels/contract_net_insertion.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/n_carrier_contract_net_safe_union_lite_fast.py",
+      "original_sha256": "9a3f7cdbd33b25e6a048490fe2ea7b57beb951fa0423d52f3bd0ed65f2dc6f1c",
+      "release_sha256": "385fcf399b3a4573059954b4fdcb0b0698613be353c9cadd7f722fefd51e5cf6",
+      "symbols": [
+        "ContractNetSafeUnionLiteFastConfig",
+        "FROZEN_SAFE_UNION_LITE_FAST_CONFIG",
+        "SAFE_UNION_LITE_FAST_METHOD_ID",
+        "_contract_net_route_state_proposals"
+      ]
+    }
+  ],
+  "farco/kernels/contract_net_safe_union.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/n_carrier_contract_net_safe_union.py",
+      "original_sha256": "1bb6b5cade99c5b4a1c62f2f76f3a25da97fe6f7d4e6e704046f9b35e293b494",
+      "release_sha256": "cb19dcb9a018b89cf42ddb01cee66a235dd4f59e6deba6c634e492a25bc5ae10",
+      "symbols": [
+        "ContractNetSafeUnionConfig",
+        "FROZEN_SAFE_UNION_CONFIG",
+        "SAFE_UNION_METHOD_ID",
+        "_stateful_config"
+      ]
+    }
+  ],
+  "farco/kernels/contract_net_safe_union_lite.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/n_carrier_contract_net_safe_union_lite.py",
+      "original_sha256": "9011cad6e39da03b58eb093196aebcf4b53eb4fec8c74b3a50cbf63c40884228",
+      "release_sha256": "f6cf196eee4b69429addfbce6bfac1b38a0a3b4829370998ee0c1aa5b47e6219",
+      "symbols": [
+        "ContractNetSafeUnionLiteConfig",
+        "SAFE_UNION_LITE_METHOD_ID",
+        "_lite_stateful_config"
+      ]
+    }
+  ],
+  "farco/kernels/delegation_semantics.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/n_carrier_delegation_semantics.py",
+      "original_sha256": "885cda282134dc934da6b790cf5513f1fe9a6161f8048f19f32ba33d15b89cd1",
+      "release_sha256": "b33d25a2dc9ea060b734c8a17a74ecf37ae498624cf3a10ee2f75ba47b956559",
+      "symbols": [
+        "DELEGATION_COST_PER_FOREIGN_TASK_M",
+        "assert_owner_map_unchanged",
+        "canonical_owner_map",
+        "delegation_cost_delta_for_transfer",
+        "expected_delegation_cost_for_bid",
+        "original_owner_hash"
+      ]
+    }
+  ],
+  "farco/kernels/initial_coordination.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/n_carrier_amrpq2_c_frontier.py",
+      "original_sha256": "f4efbe103865f8ab17110f71ec34e9890d79a015d7a46e68624330e5a77124e8",
+      "release_sha256": "af484b69e80cd1a0808b92be471c9b70d79b9987bc68ecbfcf46cf4e688db5db",
+      "symbols": [
+        "_current_c_context"
+      ]
+    }
+  ],
+  "farco/kernels/initial_route_pool.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/n_carrier_amrpq2_scale.py",
+      "original_sha256": "87995acf021618143801ff1b45e692bc2f5d2050f71996a84a6111fc0e6d97d0",
+      "release_sha256": "815cebe5f4ebfdd4e4189489e4cb0c5a888cf5a5039167824325ea71048b3d18",
+      "symbols": [
+        "SCALE_METHOD_IDS",
+        "ScaleUnifiedRoutePool",
+        "_config_for_variant",
+        "_frontier_audit",
+        "_owner_map",
+        "_owner_route_lower_bound",
+        "_package_upgrade",
+        "_scale_level"
+      ]
+    }
+  ],
+  "farco/kernels/local_alns.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/n_carrier_local_alns.py",
+      "original_sha256": "e22cf061cc37d046d7f960b916d3d25755e9cbacf5bb0877d02538b3894aa415",
+      "release_sha256": "04c03916d883fb54d0720037e23a87865ac333cde838fc42279faa01aa93bf81",
+      "symbols": [
+        "LocalAlnsConfig",
+        "_best_insertion",
+        "_construct_from_empty",
+        "_destroy_repair",
+        "_distance",
+        "_stable_seed",
+        "alns_planning_order",
+        "planning_route_length"
+      ]
+    }
+  ],
+  "farco/kernels/local_multiroute_alns.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/n_carrier_local_multiroute_alns.py",
+      "original_sha256": "5508799d028dc4e4062104ef16fce5620ae467d2d3e5dedfa74f80014ff7f932",
+      "release_sha256": "aab786713e03400e557db4f5f6707f0ab7b10d2c201d94bbecf6332e087d6a7f",
+      "symbols": [
+        "PersistentFlatRoutePool",
+        "_accept",
+        "_angular_chunks",
+        "_candidate_cost",
+        "_distance",
+        "_initialize_worker",
+        "_price_routes",
+        "_signature",
+        "_stable_seed"
+      ]
+    }
+  ],
+  "farco/kernels/local_route_archive.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/n_carrier_local_route_archive.py",
+      "original_sha256": "c03119ae40f91d78cb44360ee11730fd48342890eb31d1eacbc17ac90bca1ec0",
+      "release_sha256": "2a23ef5e8ffdeefae806e2ce8a1f15b7e30b6b21de310995c0e375a4f1422b7c",
+      "symbols": [
+        "ArchiveCandidate",
+        "CarrierLocalRouteArchive"
+      ]
+    }
+  ],
+  "farco/kernels/method_parameters.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/n_carrier_c1_c2_c3_registry.py",
+      "original_sha256": "61b1c6c77e2d7f675971fb43b9704024963c1758dd6463e11abad24b935dfad5",
+      "release_sha256": "6c1c04aba668c66e9dfaf3f52c8348a254b06ebcdbe7aee71161e1044e546c9f",
+      "symbols": [
+        "C2_METHOD_ID",
+        "C3_METHOD_ID"
+      ]
+    }
+  ],
+  "farco/kernels/multi_manager_contract_net.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/n_carrier_multi_manager_contract_net.py",
+      "original_sha256": "47ad1fd28130d2accc18ec38d98cab5e3b2f1b792c8e26e196a5d5df89315bf3",
+      "release_sha256": "cc18d2470fff983337869950ba829d3adef3b698ac03b6afa41d1fbea9c35e34",
+      "symbols": [
+        "_assignment_from_plan",
+        "_carriers",
+        "_owner_map"
+      ]
+    }
+  ],
+  "farco/kernels/multiroute_pricing.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/n_carrier_c3_adaptive_multiroute_pricing.py",
+      "original_sha256": "a3b0de1cb5b5db5f6b036a235556d3c3862d9dc77cbf5ef0f8ca17bf9b96fc73",
+      "release_sha256": "a77428e9bc4df24e9f731c856a2e190e28a917a0b0adbbb6249e51655b767c4b",
+      "symbols": [
+        "C3AdaptiveMultiRoutePricingConfig",
+        "C3_AMRP_METHOD_ID",
+        "_BundleOption",
+        "_Foundation",
+        "_affected_ids",
+        "_build_protected_foundation",
+        "_candidate_assignment",
+        "_emit",
+        "_l3_full_carrier_option",
+        "_proposal_rank",
+        "_signature"
+      ]
+    }
+  ],
+  "farco/kernels/multiroute_search.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/n_carrier_local_multiroute_alns_quality.py",
+      "original_sha256": "f0bce45e2c4948e4bd9910b2c0ed377cd75527e9e5a81acf9860890f957692fb",
+      "release_sha256": "0e533ecdc1a8aed36f1e212810082a4a0ea1737669d03a4775519e281381dbe1",
+      "symbols": [
+        "OPERATORS",
+        "QualityMultiRouteAlnsConfig",
+        "QualityMultiRouteBundle",
+        "QualityStartModeChainRequest",
+        "QualityStartModeChainResult",
+        "_ChainLocalEvaluator",
+        "_LocalPricingScenario",
+        "_balanced_barycenter_chunks",
+        "_candidate_move",
+        "_compact_chain_worker_view",
+        "_cross_exchange",
+        "_ejection_chain",
+        "_initial_routes",
+        "_partition_distance",
+        "_radial_interleave_chunks",
+        "_route_sequence",
+        "_run_quality_start_mode_chain",
+        "_select_diverse_elites",
+        "_sequence_relocate",
+        "_single_relocate",
+        "_single_swap",
+        "_target_sizes",
+        "_two_opt_star",
+        "quality_joint_multiroute_route_bundles"
+      ]
+    }
+  ],
+  "farco/kernels/package_conflicts.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/n_carrier_amrp_q3_bundle_conflict_relink.py",
+      "original_sha256": "32a6b9bbd2e5130151c394666889bedc9ff481a7b952d8b1f4897f33ca5a3864",
+      "release_sha256": "69b22415192c7326043806456da23822f1cf58a82bb59229498644bacb34246b",
+      "symbols": [
+        "AMRP_Q3_METHOD_ID",
+        "AmrpQ3Config",
+        "_conflict_regions",
+        "_local_options",
+        "_materialize_selection",
+        "_path_relink_bundle",
+        "_prefix_bundle",
+        "_region_packages",
+        "_selected_by_id",
+        "_with_persisted_owner_fallback"
+      ]
+    }
+  ],
+  "farco/kernels/preliminary_coordination.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/n_carrier_amrp_quality_archive_dual_v3.py",
+      "original_sha256": "17fb350b72ef5e553ecde3bb143a4b22c1dd452c1c5b632ac040bfd1298997da",
+      "release_sha256": "30e9033045bca80be511d9e84f983619e645513753155ed25e0c7dd33f94abad",
+      "symbols": [
+        "AMRP_Q2_METHOD_ID",
+        "AmrpQualityArchiveDualResult",
+        "FROZEN_AMRP_Q2_CONFIG",
+        "_bottlenecks",
+        "_joint_repair",
+        "_master",
+        "_unique_bids",
+        "run_amrp_quality_archive_dual_v3"
+      ]
+    }
+  ],
+  "farco/kernels/quote_workers.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/n_carrier_amrpq2_engineering_pool.py",
+      "original_sha256": "12225904297b11199e65a292b2a561322be08fb1f6afca3d4aebd9913fb18c42",
+      "release_sha256": "7830504d4f6853cadebf2058073cf5713ba2d8c0e78382d8e3527d313257950d",
+      "symbols": [
+        "EngineeringPoolAudit",
+        "EngineeringQualityChainPool",
+        "_initialize_worker"
+      ]
+    }
+  ],
+  "farco/kernels/route_bidding_protocol.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/n_carrier_route_bidding_protocol.py",
+      "original_sha256": "e53c18249b38cdd9fcdd01a5820c51fcb2d728d6a55aa694d93f3b25fb2569e5",
+      "release_sha256": "dfd08bb771a3653af79d983edef4765d4cd86ab1814d2c138cf8df2b45b03521",
+      "symbols": [
+        "CarrierResourceLimit",
+        "NCarrierCentralRouteBid",
+        "NCarrierEvaluatedResult",
+        "NCarrierPlan",
+        "_normalized_carrier_ids",
+        "build_n_carrier_agent_views",
+        "evaluate_n_carrier_selected_bids",
+        "plan_n_carrier_from_bid_sets",
+        "to_n_carrier_central_bids"
+      ]
+    }
+  ],
+  "farco/kernels/route_bidding_selection.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/n_carrier_route_bidding_selection.py",
+      "original_sha256": "2a57a5e830e24f543e44934d0613389995dbd1a5338b300d56b2b2b881b268e4",
+      "release_sha256": "cc952da08b24e9bbf2588629e0ad01481caf376d419915e6ccf7ff013ec82d91",
+      "symbols": [
+        "CentralSelectionResult",
+        "LpPriceResult",
+        "_selection_workload",
+        "_valid_bids",
+        "reduced_cost_from_lp_prices",
+        "solve_n_carrier_bid_cover_dfs",
+        "solve_n_carrier_bid_cover_lp_prices",
+        "solve_n_carrier_bid_cover_milp",
+        "validate_selected_bid_ids"
+      ]
+    }
+  ],
+  "farco/kernels/route_bids.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/progressive_route_bidding_protocol.py",
+      "original_sha256": "b415adcfd08baf483118c6e6af89b2f53a8e5725fb413569693669af255af6c9",
+      "release_sha256": "8353add94369424bc9b14397dacd2bf9f3558401bb0bd512441911e773a23136",
+      "symbols": [
+        "AgentView",
+        "AwardedTaskDisclosure",
+        "EvaluatedRouteBidRequest",
+        "PrivateTask",
+        "ProgressiveBiddingConfig",
+        "PublicOffer",
+        "RouteBidRequest",
+        "SubmittedRouteBid",
+        "VisibilityAudit",
+        "_bid_payload_units",
+        "_deduplicate_bids",
+        "_make_bid",
+        "_make_priced_bid",
+        "_submitted_bid_from_column",
+        "_view_proxy_tasks",
+        "deduplicate_route_bids",
+        "evaluate_route_bid_request",
+        "evaluate_route_bid_request_with_local_tasks"
+      ]
+    }
+  ],
+  "farco/kernels/route_columns.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/two_level_drcg_small_experiment.py",
+      "original_sha256": "4d120436b069f5cb7cc395a6b68fa63b410ccf2eaeedc725e38bf014d10ff64b",
+      "release_sha256": "9d9cb0c8510170a1d4a2e8964d5bbecfcf3c4f386c9ea2729086274b5d77091a",
+      "symbols": [
+        "Agent",
+        "COMMUNICATION_COST_M",
+        "DISCLOSURE_PER_FOREIGN_TASK_M",
+        "EXACT_ROUTE_ORDER_LIMIT",
+        "FIXED_ROUTE_COST_M",
+        "MasterSolution",
+        "RISK_WEIGHT",
+        "RouteColumn",
+        "Task",
+        "_coord",
+        "assign_regions",
+        "best_planning_order",
+        "improve_order_two_opt",
+        "make_route_column",
+        "nearest_planning_order",
+        "route_coverage_audit",
+        "route_length_for_order",
+        "xy_distance"
+      ]
+    }
+  ],
+  "farco/kernels/route_decomposition.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/n_carrier_c3_route_decomposition.py",
+      "original_sha256": "995d59e1c50372b6db4a104be0d3e182a3a8000a0e8881217fd215892baa4d72",
+      "release_sha256": "c4c39350d1e03ad0b8c7180c5d9e896f61d1e3693f87e7acc6934979c31443ae",
+      "symbols": [
+        "C3RouteDecompositionConfig",
+        "C3_RD_METHOD_ID",
+        "FROZEN_C3_RD_PILOT_CONFIG",
+        "_authorized_candidate_views",
+        "_balanced_angular_chunks",
+        "_best_assignment_bundle",
+        "_build_local_replacement_bundle",
+        "_distance",
+        "_evaluate_partition_bundle",
+        "_nearest_route_ids",
+        "_refine_selected_candidate_routes",
+        "_route_centroid",
+        "_selected_bids"
+      ]
+    }
+  ],
+  "farco/kernels/route_pool_generation.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/n_carrier_amrp_quality_v2.py",
+      "original_sha256": "71d666861a254d57485e8df0ced2566baf53da833bf8553863eb57c5bf1fdd97",
+      "release_sha256": "3d9d7040af6e661da3ad05bac67859b5a00ee6a67705268e3c2de6959cb7ee36",
+      "symbols": [
+        "AMRP_Q_METHOD_ID",
+        "AmrpQualityConfig",
+        "FROZEN_AMRP_Q_CONFIG",
+        "_QualityBundleOption",
+        "_dedupe_candidate_bids",
+        "_quality_multiroute_options",
+        "_safe_jaccard",
+        "_select_conflict_targets",
+        "_select_option_elites",
+        "_sum_counts"
+      ]
+    }
+  ],
+  "farco/kernels/stateful_marginal_bundle_pool.py": [
+    {
+      "original": "paper_workspace/04_compensation/06_formal_v5e2r_loo_20260831/02_source_snapshot/python/n_carrier_stateful_marginal_bundle_pool.py",
+      "original_sha256": "b84be97e82d06d08f63186f871fb4ff49d18999a8a77e9857fb319af388bc893",
+      "release_sha256": "e772dda3098685ea3cae667eb0d42059eeb47f72bc8b1d99d757a933f5f28eea",
+      "symbols": [
+        "CONFLICT_METHOD_ID",
+        "DIVERSE_BUNDLE_CONFIG",
+        "DIVERSE_METHOD_ID",
+        "StatefulMarginalBundlePoolConfig",
+        "StatefulProposal",
+        "_best_insertion",
+        "_manager_fragments",
+        "_removal_quote",
+        "_route_length",
+        "_route_state"
+      ]
+    }
+  ],
+  "farco/ledger.py": [
+    {
+      "original": "research_prototypes/module3_VBQ_ledger_bridge_20261109/ledger_bridge.py",
+      "original_sha256": "712a57738acbe19ea653678d751196261e2088b81049c11d403d444b4ef73345",
+      "release_sha256": "91307d73a6b9a788ce3d8a8dbff6d47a497efdd3a711bdf38074db22a4b91815"
+    }
+  ],
+  "farco/loo.py": [
+    {
+      "original": "research_prototypes/module3_cond_vbq_loo_n10_n15_20261115/loo_settlement.py",
+      "original_sha256": "50a78e9228a609cbd6b57e894084f43889f1c061fb88ed5e3bd447054a49a1e6",
+      "release_sha256": "da65f4d80656eafad69d93cc18a0d993e623115511581bd1946c59d4c187e5da"
+    }
+  ],
+  "farco/master_columns.py": [
+    {
+      "original": "research_prototypes/farco_demand_driven_pricing_20260920/metadata_only.py",
+      "original_sha256": "eff243123fc5ece00723807e34c45a100b22bfad7416ef37c38edf8d8adbf205",
+      "release_sha256": "b8cd4397391af2ac6ee7d344a39feef132d44b999e30bd7fd3c458a9baba0ac3"
+    }
+  ],
+  "farco/messages.py": [
+    {
+      "original": "research_prototypes/FARCO_研究档案/108_V中央摘要接口落实_20261020/wire108.py",
+      "original_sha256": "fb5ebb71a12384fdf6011782ae1dbf87f15d53ae9acd1a91491e094ad6bd8248",
+      "release_sha256": "9671bc32f21241d36dd7151b1904495027477da322f22290ff0dd199081345e6"
+    }
+  ],
+  "farco/offer_menu.py": [
+    {
+      "original": "research_prototypes/module3_VBQ_ledger_bridge_20261109/saved_menu_pilot.py",
+      "original_sha256": "808046a79e745e441e949a01b3237854e8b852e14f8729f6725ffc41a4e55e34",
+      "release_sha256": "0c90dd64ee939fc59f29819eedc58f856c5a96951202d28c537ce12018b74b06"
+    }
+  ],
+  "farco/ownership.py": [
+    {
+      "original": "research_prototypes/farco_demand_driven_pricing_20260920/owner_ledger_v2.py",
+      "original_sha256": "41449c3fe2cda1b2d1ab3cb81e1dda0a40071d48f098a3a4cf00f09cf343580e",
+      "release_sha256": "8dca6e4fa3442436c07e6ee1be40f6e6931f7c27c81f7c4c9d6a4a4cf8b1a22a"
+    }
+  ],
+  "farco/permissions.py": [
+    {
+      "original": "research_prototypes/FARCO_研究档案/118_完整V按需披露集成小试_20261021/access118.py",
+      "original_sha256": "2084c17278d514cf3496ab30f7b828f1728b6019a92283ef94e3b6270e1f70ac",
+      "release_sha256": "c70282f368a323c6449d872bc89771a91fd620e6bcf13313d74716fa2b00ab8e"
+    },
+    {
+      "original": "research_prototypes/three_module_execution_20261025/bindings.py",
+      "original_sha256": "8b76a033d43ed6b9a7599696e7bfa6ab63733819caa4dfe1afa188c9a8e7ff0b",
+      "release_sha256": "c70282f368a323c6449d872bc89771a91fd620e6bcf13313d74716fa2b00ab8e",
+      "symbols": [
+        "audit_class.UnifiedViewAudit.inspect"
+      ]
+    }
+  ],
+  "farco/plan_checks.py": [
+    {
+      "original": "research_prototypes/FARCO_研究档案/19_提案接受机会诊断_20260923/probe.py",
+      "original_sha256": "83eb53fad969f36c70676ffed2c0395672e95791d7fcb1abcef6bfdd4900d5d3",
+      "release_sha256": "9b363574f85c63b76e93be377739c4eed1a91733957124811caa726cda42e333",
+      "symbols": [
+        "check_plan"
+      ]
+    }
+  ],
+  "farco/pool_start.py": [
+    {
+      "original": "research_prototypes/module3_cond_vbq_loo_n10_n15_20261115/run.py",
+      "original_sha256": "7d607773f26835edee08fc52a21131f9aa4de4dc7c5cdcf3967a1f00f47a759b",
+      "release_sha256": "3a8ed2f3f9f27cf27e30f144b821ec77c9439bf5b40323b86f16737fc563604b"
+    }
+  ],
+  "farco/pricing.json": [
+    {
+      "original": "research_prototypes/module3_VBQ_native_coalitions_20261109/PROTOCOL.json",
+      "original_sha256": "5ea7740db05c5a8b78fe5ea37a494d0a789c3c054deb76d7f369ce4e6b075067",
+      "release_sha256": "87859f1f27f528267128d822103abf639f9e0eb897471c32e10c55362c41c5a2"
+    }
+  ],
+  "farco/pricing.py": [
+    {
+      "original": "caie-v167-release/farco/pricing.py",
+      "original_sha256": "2ae6f436fbc8a2fe61f83950022ed6f208bb2a77cf4734336974e68b154ba574",
+      "release_sha256": "42309b11db821522ea50c05ef637b4840c0c0e305ed5fb73381814120a918653"
+    }
+  ],
+  "farco/process_accounting.py": [
+    {
+      "original": "research_prototypes/FARCO_研究档案/40_内部方案反馈与请求变化小试_20260923/r40_run.py",
+      "original_sha256": "72e847ec2abd1c4f47053b5d01e9d964155f890c6d3a14b09bb3cdc6b10d11cf",
+      "release_sha256": "45cf977d22f2bce664bf155ad9b388f9c7640050fc519c90389b59358638cc01",
+      "symbols": [
+        "FileTime",
+        "WorkerCPU"
+      ]
+    },
+    {
+      "original": "research_prototypes/FARCO_研究档案/94_E25冻结跨规模验证_20261008/hardware94.py",
+      "original_sha256": "769e04ae77c454fd2fedab69f15da814a0f1271812554fb82a341de10eb775aa",
+      "release_sha256": "45cf977d22f2bce664bf155ad9b388f9c7640050fc519c90389b59358638cc01",
+      "symbols": [
+        "kernel",
+        "affinity",
+        "apply_environment"
+      ]
+    }
+  ],
+  "farco/replay.py": [
+    {
+      "original": "caie-v167-release/farco/replay.py",
+      "original_sha256": "d472d07dd9fb0b7204e80bea8c6f7ac987d7eb85b14490e99670f45ce362aca1",
+      "release_sha256": "2369cb2e6938522b0bdea1a19da284554d144353eef5c16d04e0583c52ca3a54"
+    }
+  ],
+  "farco/requested_tasks.py": [
+    {
+      "original": "research_prototypes/FARCO_研究档案/111_前段按请求披露小试_20261020/scoped_tasks111.py",
+      "original_sha256": "e09ed7c1103d144ac4c008e49ec1c95c60d605b9200201732ee2ff8b92f00f00",
+      "release_sha256": "bd4b1a4684d32ee5f1e25f298cc239da9b5b3f4f36538c0be62c58cabfad4173"
+    }
+  ],
+  "farco/route_exchange.py": [
+    {
+      "original": "research_prototypes/FARCO_研究档案/118_完整V按需披露集成小试_20261021/suffix118.py",
+      "original_sha256": "7adbeb5d069f2afc822d9c62685ed00cb296ee7a115953dfb976d328e41e82cd",
+      "release_sha256": "521d22e5164ee68b1f77e26f8057cbedbeaf5aa01c3bf658b41d3ac7f93704fa"
+    }
+  ],
+  "farco/route_quotation.py": [
+    {
+      "original": "research_prototypes/FARCO_研究档案/79_增量完整路线报价小试_20261007/common79.py",
+      "original_sha256": "546138d2989157680f572a2eaa442ad846ecb0a0f2bfa5326ea55a32d7e86c46",
+      "release_sha256": "82ee35ad507767ff4c6d2a2f4dd6f745ba51f8d1ed862f6e6def15da4b37a0b1",
+      "symbols": [
+        "bids_for"
+      ]
+    },
+    {
+      "original": "research_prototypes/FARCO_研究档案/79_增量完整路线报价小试_20261007/benchmark79.py",
+      "original_sha256": "9ffa8181798cba6684cb30847b79d381397389f8726991282b610a22c879e243",
+      "release_sha256": "82ee35ad507767ff4c6d2a2f4dd6f745ba51f8d1ed862f6e6def15da4b37a0b1",
+      "symbols": [
+        "solve_chain"
+      ]
+    },
+    {
+      "original": "research_prototypes/FARCO_研究档案/80_增量报价完整规划小试_20261007/deployment80.py",
+      "original_sha256": "d8b8ff7a1ceb15c23bc2ac19ecfa87ff42e7a1bc87d3feee1c61eefb7f25fe54",
+      "release_sha256": "82ee35ad507767ff4c6d2a2f4dd6f745ba51f8d1ed862f6e6def15da4b37a0b1",
+      "symbols": [
+        "SequenceResult",
+        "sequence_chain",
+        "SequencePool",
+        "ResearchOracle"
+      ]
+    }
+  ],
+  "farco/route_seed.py": [
+    {
+      "original": "research_prototypes/farco_frontend_diagnostic_20260920/diagnostic.py",
+      "original_sha256": "369701fd5ed0683c1fad0d01dda632135ca6be7f6efb69b831ae0407e30827d1",
+      "release_sha256": "a6cd21f8ecdc0cd0a968a7779aa69d8ef7786a3e04497d9df5fed07b1be263c0",
+      "symbols": [
+        "route_cost",
+        "seed_routes"
+      ]
+    },
+    {
+      "original": "research_prototypes/farco_capacity_threshold_20260920/pilot.py",
+      "original_sha256": "805f5d751a0a19530356ed82d8502f27e7581cd2e1a79b0562288a3fd7ffd629",
+      "release_sha256": "a6cd21f8ecdc0cd0a968a7779aa69d8ef7786a3e04497d9df5fed07b1be263c0",
+      "symbols": [
+        "repaired_seed",
+        "digest"
+      ]
+    }
+  ],
+  "farco/route_state.py": [
+    {
+      "original": "research_prototypes/FARCO_研究档案/40_内部方案反馈与请求变化小试_20260923/internal_search.py",
+      "original_sha256": "b3dee9dcd4f11486e73bafc9cdc9fe57146830c648b8e1c2da76c709f00a78e6",
+      "release_sha256": "e979c41f36cb90975124d81d5bcf2a1062d5cab0c5302c54c1fdb23c95238693",
+      "symbols": [
+        "digest",
+        "signatures",
+        "FrozenViews",
+        "State",
+        "make_state",
+        "request_key",
+        "edge_proxy",
+        "Requests",
+        "FullOracle"
+      ]
+    }
+  ],
+  "farco/route_verification.py": [
+    {
+      "original": "research_prototypes/FARCO_研究档案/113_后段有界查询固定状态小试_20261020/verify113.py",
+      "original_sha256": "392bde2f9c440c0de2d716dd84b4c51c923d516d5ba6242c323e4afaf3b8ade3",
+      "release_sha256": "30d5fffd95553b26a218962207b93bebc3750cf4ccce6936e0c9f81827c9eb7f",
+      "symbols": [
+        "messages"
+      ]
+    },
+    {
+      "original": "research_prototypes/FARCO_研究档案/118_完整V按需披露集成小试_20261021/verify118.py",
+      "original_sha256": "3dcba1de4bf2260b335d3cb1a1a5dec4446ce0f19bc5faee3bd416463c6ada01",
+      "release_sha256": "30d5fffd95553b26a218962207b93bebc3750cf4ccce6936e0c9f81827c9eb7f",
+      "symbols": [
+        "check_information"
+      ]
+    },
+    {
+      "original": "research_prototypes/three_module_execution_20261025/verify_e0.py",
+      "original_sha256": "d6e8d6010c37ff728f7d21f336b225f294389fef540287c5838bbe4afa7d8566",
+      "release_sha256": "30d5fffd95553b26a218962207b93bebc3750cf4ccce6936e0c9f81827c9eb7f",
+      "symbols": [
+        "main",
+        "read_index"
+      ]
+    }
+  ],
+  "farco/runtime.py": [
+    {
+      "original": "research_prototypes/three_module_execution_20261025/worker.py",
+      "original_sha256": "758bc470e7fc75aa610856a490bc0afa9ba6baa10e1e749c22d1879df6b54bf3",
+      "release_sha256": "47c879583ae073a33a8be06628a70cd0ba9f45dfe646f79845b8acea22a4b792",
+      "symbols": [
+        "main"
+      ]
+    },
+    {
+      "original": "caie-v167-release/farco/runtime.py",
+      "original_sha256": "4e9de0724eb9b7c7bf14762278e0178782bbaeef24b6661a680ea5c4fda5c5f0",
+      "release_sha256": "47c879583ae073a33a8be06628a70cd0ba9f45dfe646f79845b8acea22a4b792",
+      "symbols": [
+        "verify_routes",
+        "route_job"
+      ]
+    }
+  ],
+  "farco/scenario.py": [
+    {
+      "original": "research_prototypes/farco_frontend_diagnostic_20260920/diagnostic.py",
+      "original_sha256": "369701fd5ed0683c1fad0d01dda632135ca6be7f6efb69b831ae0407e30827d1",
+      "release_sha256": "b0b01d05cb06e1354ae26b6adfecea9dc1de1384fea92f892643926323f49633",
+      "symbols": [
+        "PlanningTask",
+        "make_scenario"
+      ]
+    },
+    {
+      "original": "research_prototypes/FARCO_研究档案/46_G未见家族确认_20260926/input_adapter.py",
+      "original_sha256": "2c6a46bbec03091b68473da38ae05d6a3473f1677c0c26ddcc00a2458f3cc8bd",
+      "release_sha256": "b0b01d05cb06e1354ae26b6adfecea9dc1de1384fea92f892643926323f49633",
+      "symbols": [
+        "assert_hidden_guard"
+      ]
+    }
+  ],
+  "farco/sequence_search.py": [
+    {
+      "original": "research_prototypes/FARCO_研究档案/79_增量完整路线报价小试_20261007/sequence_kernel.py",
+      "original_sha256": "165fcbd2cf33d5ff6a8417a81dbf249f08073f8bf7afc34e67a6213c5b1965ec",
+      "release_sha256": "20a6a95d1aecf1be1defa59b6b475e36b3f33a1edc966365d27baf64d5cddb56"
+    }
+  ],
+  "farco/settlement.py": [
+    {
+      "original": "research_prototypes/module3_cond_vbq_loo_n10_n15_20261115/replay_equal_fallback.py",
+      "original_sha256": "0f36c8190f0edfe2cdc3305e51bebfba539b67eb750c5610e9dfdcdc98ad4afa",
+      "release_sha256": "7fb99739bb929a5e1994445a78d2ceade49958f537c1fbc0c638d6a66f12afc8"
+    }
+  ],
+  "farco/task_projection.py": [
+    {
+      "original": "research_prototypes/farco_demand_driven_pricing_20260920/flat_projection.py",
+      "original_sha256": "dd5ec55c60f4e4488c8954dbf6bfe799882c8b11ccad49a5135f79e124a2185f",
+      "release_sha256": "39150ca259cbed2a113bf4aa47c9a39bd90b7cd21eb2a264cd1cca077d0babdb"
+    }
+  ],
+  "farco/worker_views.py": [
+    {
+      "original": "research_prototypes/farco_demand_driven_pricing_20260920/bench_scoped.py",
+      "original_sha256": "a96ec770cc826115a7f4128024c0134d6b4fef2daca287cd3d4d136ebf90222e",
+      "release_sha256": "37f9a3be129a20f8355f2cd2ac4f307dbf04476ec32e30281f712c46cae7ad2f",
+      "symbols": [
+        "Scoped"
+      ]
+    }
+  ],
+  "run.py": [
+    {
+      "original": "caie-v167-release/run.py",
+      "original_sha256": "e959fae07bae3a3e14790a44135e4c9c42e33f1ab7e4a5df9180ecc6c0929e06",
+      "release_sha256": "9ff55720dde35579668b74fea82847c44d3a2fb79c5ea8bf22d157c63fa3d100"
+    }
+  ]
+}

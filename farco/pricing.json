@@ -1,0 +1,21 @@
+{
+  "nomination": {
+    "rounds": 3,
+    "requests_per_owner_per_round": 16,
+    "partner_cap": 5
+  },
+  "quote": {
+    "starts": [
+      "angular",
+      "angular_shift",
+      "radial_interleave",
+      "balanced_barycenter"
+    ],
+    "seconds_per_start": 0.4205597000000125,
+    "workers": 4
+  },
+  "menu": {
+    "master_limit_sec": 30.0
+  },
+  "hard_case_timeout_sec": 3600
+}
